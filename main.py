@@ -328,6 +328,8 @@ tuft(724, 628, 11, STUFF)
 tuft(948, 612, 10, ORANGE_D)
 
 
+# Finisher polish: the gag is the contrast — a haloed, paw-raised cat
+# swearing innocence beside a sofa that is plainly guilty evidence.
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)

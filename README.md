@@ -16,6 +16,13 @@ everywhere, a cushion lies toppled on the rug, and a puff of stuffing is
 still stuck on the cat's head. No text, no panels: the joke reads at
 thumbnail size.
 
+## Why it works
+
+The cat performs innocence — halo, raised paw, eyes averted — while
+every detail around it testifies against it: claw marks, bursting
+stuffing, a cat-shaped dent, fur everywhere, and stuffing still stuck
+on its head.
+
 ## Run
 
 ```sh
